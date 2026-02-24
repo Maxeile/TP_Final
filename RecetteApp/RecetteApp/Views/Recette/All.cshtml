@@ -1,0 +1,18 @@
+﻿@model List<RecetteApp.DTOs.RecetteShortDto>
+
+<h1>Liste des recettes</h1>
+
+<ul>
+    @foreach (var r in Model)
+    {
+        <li>
+            <strong>@r.Nom</strong>
+            - @r.TempsPreparation min
+            - @r.Difficulte
+
+            <a href="/Recette/Detail/@r.Id">Détail</a>
+            <a href="/Recette/Update/@r.Id">Modifier</a>
+            <a href="/Recette/Delete/@r.Id">Supprimer</a>
+        </li>
+    }
+</ul>

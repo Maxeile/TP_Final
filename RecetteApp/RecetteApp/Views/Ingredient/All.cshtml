@@ -1,0 +1,26 @@
+﻿@model List<RecetteApp.Models.Ingredient>
+
+<h1>Liste des ingrédients</h1>
+
+<p>
+    <a href="/Ingredient/Create">+ Ajouter un ingrédient</a>
+</p>
+
+@if (Model == null || Model.Count == 0)
+{
+    <p>Aucun ingrédient.</p>
+}
+else
+{
+    <ul>
+        @foreach (var i in Model)
+        {
+            <li>
+                <strong>@i.Nom</strong>
+                <a href="/Ingredient/Detail/@i.Id">Détail</a>
+                <a href="/Ingredient/Update/@i.Id">Modifier</a>
+                <a href="/Ingredient/Delete/@i.Id">Supprimer</a>
+            </li>
+        }
+    </ul>
+}

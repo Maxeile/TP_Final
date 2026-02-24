@@ -1,0 +1,57 @@
+﻿@model RecetteApp.DTOs.RecetteDetailDto
+
+<h1>@Model.Nom</h1>
+
+<p><strong>Temps :</strong> @Model.TempsPreparation min</p>
+<p><strong>Difficulté :</strong> @Model.Difficulte</p>
+
+<h3>Description</h3>
+<p>@Model.Description</p>
+
+<h3>Ingrédients</h3>
+
+@if (Model.Ingredients == null || Model.Ingredients.Count == 0)
+{
+    <p>Aucun ingrédient associé à cette recette.</p>
+}
+else
+{
+    <ul>
+        @foreach (var ing in Model.Ingredients)
+        {
+            <li>
+                @ing.Nom — @ing.Quantite
+                <a href="/Recette/RemoveIngredient?recetteId=@Model.Id&ingredientId=@ing.IngredientId">
+                    Supprimer
+                </a>
+            </li>
+        }
+    </ul>
+}
+
+<h3>Ajouter un ingrédient</h3>
+
+<form method="post" action="/Recette/AddIngredient">
+    <input type="hidden" name="recetteId" value="@Model.Id" />
+
+    <div>
+        <label>Ingrédient :</label>
+        <select name="ingredientId">
+            @foreach (var ing in ViewBag.AllIngredients)
+            {
+                <option value="@ing.Id">@ing.Nom</option>
+            }
+        </select>
+    </div>
+
+    <div>
+        <label>Quantité :</label>
+        <input type="text" name="quantite" />
+    </div>
+
+    <button type="submit">Ajouter</button>
+</form>
+
+<p>
+    <a href="/Recette/All">⬅ Retour à la liste</a>
+</p>

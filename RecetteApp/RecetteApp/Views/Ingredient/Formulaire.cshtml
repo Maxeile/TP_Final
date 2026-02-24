@@ -1,0 +1,21 @@
+﻿@model RecetteApp.Models.Ingredient
+
+<h1>Formulaire Ingrédient</h1>
+
+<form method="post" action="@ViewBag.Action">
+
+    <input type="hidden" name="Id" value="@Model?.Id" />
+
+    <div>
+        <label>Nom</label><br />
+        <input type="text" name="Nom" value="@Model?.Nom" />
+    </div>
+
+    <br />
+    <button type="submit">Enregistrer</button>
+
+</form>
+
+<p>
+    <a href="/Ingredient/All">⬅ Retour</a>
+</p>

@@ -1,0 +1,36 @@
+﻿@model RecetteApp.Models.Recette
+
+<h1>Formulaire Recette</h1>
+
+<form method="post" action="@ViewBag.Action">
+
+    <input type="hidden" name="Id" value="@Model.Id" />
+
+    <div>
+        <label>Nom</label><br />
+        <input type="text" name="Nom" value="@Model.Nom" />
+    </div>
+
+    <div>
+        <label>Description</label><br />
+        <textarea name="Description">@Model.Description</textarea>
+    </div>
+
+    <div>
+        <label>Temps de préparation (minutes)</label><br />
+        <input type="number" name="TempsPreparation" value="@Model.TempsPreparation" />
+    </div>
+
+    <div>
+        <label>Difficulté</label><br />
+        <input type="text" name="Difficulte" value="@Model.Difficulte" />
+    </div>
+
+    <br />
+    <button type="submit">Enregistrer</button>
+
+</form>
+
+<p>
+    <a href="/Recette/All">⬅ Retour</a>
+</p>

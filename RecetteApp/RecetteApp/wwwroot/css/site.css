@@ -1,0 +1,122 @@
+.navbar-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #F1D27A;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 0 0 6px rgba(212,175,55,0.35), 0 2px 4px rgba(0,0,0,0.4);
+}
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+body.app-bg {
+    background: #E8E1CF;
+    color: #1B1B1B;
+}
+
+.navbar-custom {
+    background: #0F2A23;
+    border-bottom: 2px solid #D4AF37;
+    padding: 14px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+.navbar-brand img {
+    height: 100px;
+    width: auto;
+}
+
+.nav-custom {
+    color: #F1D27A !important;
+    font-weight: 600;
+    margin-left: 25px;
+    font-size: 1.15rem;
+    letter-spacing: 0.3px;
+    transition: 0.2s;
+}
+
+    .nav-custom:hover {
+        color: white !important;
+    }
+
+
+main.container {
+    margin-top: 30px;
+}
+
+.title-main {
+    font-family: Georgia, serif;
+    font-size: 2.6rem;
+    color: #0F2A23;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: #555;
+    font-size: 1.05rem;
+}
+
+.recipe-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    height: 100%;
+    max-width: 115%; /*15% plus large */
+    margin: 0 auto; /* centre la card dans sa colonne */
+}
+
+    .recipe-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 18px 45px rgba(0,0,0,0.15);
+    }
+
+.recipe-img {
+    width: 100%;
+    height: 350px; /*  25% plus long que 200px */
+    object-fit: cover;
+}
+
+.recipe-card .p-3 {
+    padding: 24px !important;
+}
+
+
+.btn-gold {
+    background: #D4AF37;
+    border: none;
+    color: white;
+    font-weight: 600;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+    .btn-gold:hover {
+        background: #b8962e;
+        color: white;
+    }
+
+
+.footer-custom {
+    background: #0F2A23;
+    color: #F1D27A;
+    padding: 20px 0;
+    border-top: 2px solid #D4AF37;
+    margin-top: 60px;
+}
+
+    .footer-custom p {
+        margin: 0;
+    }
